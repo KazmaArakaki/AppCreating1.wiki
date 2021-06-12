@@ -8,4 +8,5 @@
 ＃ つくるのリンク
 - [お問い合わせフォーム](https://docs.google.com/forms/d/1jTit3yoha4seQTbcKaHyLqSn5ijLVZ9FPJ39uN3wS4s/edit)
 - [会社概要・利用規約・プライバシーポリシー](https://sites.google.com/d/1dhkqI4bDgZo3fr6WdbrrCkoCMsYFhOkb/p/1sLog5OWNP_7D7Yi8a6wZS_o1pvv_30pj/edit)
-- [OpenToonzのビデオ](https://www.youtube.com/watch?v=gkmyO3OvagU&t=57s https://www.youtube.com/watch?v=5XDOW5dOamY&t=183s)
+- [OpenToonzのビデオ１](https://www.youtube.com/watch?v=gkmyO3OvagU&t=57s)
+- [OpenToonzのビデオ２](https://www.youtube.com/watch?v=5XDOW5dOamY&t=183s)
